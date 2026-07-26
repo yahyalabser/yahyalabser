@@ -97,7 +97,7 @@ Projet du tronc commun de l'**École 42 / 1337** : construire une petite infrast
 
 `Docker` `Docker Compose` `Linux` `Réseaux`
 
-**→** [github.com/yahyalabser/inception42](https://github.com/yahyalabser/inception42)
+**→** [github.com/yahyalabser/inception42](https://github.com/yahyalabser/inception)
 
 <br>
 
